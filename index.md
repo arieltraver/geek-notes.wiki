@@ -1,8 +1,10 @@
-#Welcome to Ari's Shell notes!
-###_Becoming a Super User one trick at a time._
+# Welcome to Ari's Shell notes!
 
-##The basics
-###_Let's hope I never forget..._
+## _Becoming a Super User one trick at a time._
+
+## The basics
+
+### _Let's hope I never forget..._
 * cd: change directory
 	* "cd .." = go to the parent director
 	* "cd - " = go to the last directory you were in
@@ -10,7 +12,13 @@
 * mkdir: make a directory
 * exit: quit the shell
 * rm: remove
-	*"rm -r" = recursively remove everything in a directory
+
+* recursively remove everything in a directory
+
+	```sh
+	rm -r ./path/to/dir
+	```
+
 * ls: list the contents of the current directory
 	*"ls -v" = list even files the computer doesn't feel like showing you
 	*"ls -A" = list ALL files no matter what, including .git!
