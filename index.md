@@ -23,7 +23,7 @@
 	*"ls -v" = list even files the computer doesn't feel like showing you
 	*"ls -A" = list ALL files no matter what, including .git!
 * vi: open a document with mac builtin vim
-	* download neovim for a better terminal editor
+	* downloa neovim for a better terminal editor
 * homebrew: a useful package manager
 	* install online, then use "brew install" or "brew cask install" to get whatever you want! see brew's man page for more details.
 * coreutils: the stuff from GNU that we wish we had, if apple would stop being apple
@@ -36,7 +36,9 @@
 	* example: sips -s format jpeg filename.gif --out newfilename.jpg
 * tcpdump: get network connections
 	* example: 
-	```tcpdump -i en0 -v -f "output.pcap"```
+	```sh
+	tcpdump -i en0 -v -f "output.pcap"
+	```
 	* must be run with sudo
 * launchctl: manage daemons
 	* must be run with sudo
@@ -52,6 +54,12 @@
 * ssh: Log into a remote machine or server using an SSH connection
 	* Public keys can be configured in the ~/.ssh directory to avoid having to log in every time
 * find: helps locate files which may be any which where on your computer
-	* example: find /Users -name "example.txt"
+	* example:
+	```sh
+	find /Users -name "example.txt"
+	```
 * gcc: compile a c file into an executable
-	* example: gcc -o "test.c" -Wall -Werror
+	* example:
+	```sh
+	gcc -o "test.c" -Wall -Werror
+	```
